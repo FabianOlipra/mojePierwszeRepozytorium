@@ -1,0 +1,90 @@
+.hello{
+    font-size: 16px;
+}
+p{
+    font-size: 2rem;
+}
+@media only screen and (max-width: 567px) {
+    gfhfgh {
+        background-color: rgb(251, 255, 0);
+    }
+    }
+    @media only screen and (min-width: 992px) {
+        fghfghy {
+            background-color: rgb(255, 0, 0);
+        }
+    }       
+.text1 {
+    font-size: 50px;
+    color: white;
+}
+header{
+    background-color: rgb(43, 43, 43);
+    text-align: center;
+    padding-bottom: 2px;
+    padding-top: 2px;
+    width: 800px;
+    margin-left: auto;
+    margin-right: auto;
+}
+.lh{
+    background-color: rgb(85, 85, 85);
+}
+.ps{
+    color: white;
+    text-align: center;
+    text-decoration: none;
+}
+.ps:hover{
+    background-color: rgb(46, 190, 46);
+}
+.green{
+    color: rgb(0, 168, 0);
+    font-size: 25px;
+}
+.hokk{
+    background-color: white;
+    margin-left: auto;
+    margin-right: auto;
+    margin-top: 20px;
+    height: auto;
+    width: 650px;
+    border-radius: 10px;
+    box-shadow: 5px 5px 8px rgba(0, 0, 0, 0.5);
+}
+.text2{
+    font-size: 15px;
+    color: black;
+}
+body {
+    background-color: rgb(226, 226, 226);
+}
+.hons{
+    background-color: white;
+    margin-left: auto;
+    margin-right: auto;
+    margin-top: 20px;
+    height: auto;
+    width: 650px;
+    border-radius: 10px;
+    box-shadow: 5px 5px 8px rgba(0, 0, 0, 0.5);
+}
+footer{
+    background-color: rgb(43, 43, 43);
+    text-align: center;
+    padding-bottom: 2px;
+    padding-top: 2px;
+    width: 800px;
+    margin-left: auto;
+    margin-right: auto;
+}
+.text3 {
+    font-size: 15px;
+    color: white;
+}
+.obr {
+    height: 300px;
+    width: 650px;
+    box-shadow: 0px 5px 8px rgba(0, 0, 0, 0.5);
+    border-radius: 10px;
+}
